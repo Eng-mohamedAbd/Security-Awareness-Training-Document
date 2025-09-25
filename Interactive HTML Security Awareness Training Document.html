@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html data-theme="light" lang="en" style=""><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Awareness Training for New Employees</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+      body {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 32px 80px;
+        position: relative;
+        box-sizing: border-box;
+        font-family: 'Inter', Arial, sans-serif;
+        line-height: 1.6;
+        color: #2c3e50;
+      }
+
+      .header-section {
+        text-align: center;
+        margin-bottom: 48px;
+        padding: 32px 0;
+        border-bottom: 3px solid #3498db;
+      }
+
+      .header-section h1 {
+        color: #2c3e50;
+        font-size: 2.5em;
+        margin-bottom: 16px;
+        font-weight: 700;
+      }
+
+      .subtitle {
+        font-size: 1.2em;
+        color: #7f8c8d;
+        font-weight: 500;
+      }
+
+      .toc {
+        background-color: #f8f9fa;
+        padding: 24px;
+        margin: 32px 0;
+        border-left: 4px solid #3498db;
+      }
+
+      .toc h2 {
+        color: #2c3e50;
+        margin-bottom: 16px;
+      }
+
+      .toc ol {
+        margin: 0;
+        padding-left: 24px;
+      }
+
+      .toc li {
+        margin-bottom: 8px;
+        font-weight: 500;
+      }
+
+      .section {
+        margin: 48px 0;
+        padding: 24px 0;
+      }
+
+      .section h2 {
+        color: #2c3e50;
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 8px;
+        font-size: 1.8em;
+        font-weight: 600;
+      }
+
+      .section h3 {
+        color: #34495e;
+        margin-top: 32px;
+        font-size: 1.3em;
+        font-weight: 600;
+      }
+
+      .warning-box {
+        background-color: #fdf2f2;
+        border: 1px solid #e74c3c;
+        border-left: 4px solid #e74c3c;
+        padding: 16px;
+        margin: 24px 0;
+      }
+
+      .warning-box h4 {
+        color: #c0392b;
+        margin: 0 0 8px 0;
+        font-weight: 600;
+      }
+
+      .tip-box {
+        background-color: #f0f8ff;
+        border: 1px solid #3498db;
+        border-left: 4px solid #3498db;
+        padding: 16px;
+        margin: 24px 0;
+      }
+
+      .tip-box h4 {
+        color: #2980b9;
+        margin: 0 0 8px 0;
+        font-weight: 600;
+      }
+
+      .example-email {
+        background-color: #ffffff;
+        border: 1px solid #bdc3c7;
+        padding: 16px;
+        margin: 16px 0;
+        font-family: 'Courier New', monospace;
+        font-size: 0.9em;
+      }
+
+      .email-header {
+        border-bottom: 1px solid #ecf0f1;
+        padding-bottom: 8px;
+        margin-bottom: 12px;
+        font-weight: 600;
+      }
+
+      .red-flag {
+        background-color: #fff5f5;
+        color: #e74c3c;
+        padding: 2px 6px;
+        font-weight: 600;
+        font-size: 0.8em;
+      }
+
+      .checklist {
+        background-color: #f8f9fa;
+        padding: 20px;
+        margin: 20px 0;
+      }
+
+      .checklist ul {
+        margin: 0;
+        padding-left: 24px;
+      }
+
+      .checklist li {
+        margin-bottom: 8px;
+      }
+
+      .attack-technique {
+        margin: 24px 0;
+        padding: 16px;
+        border: 1px solid #ecf0f1;
+        background-color: #fdfdfd;
+      }
+
+      .attack-technique h4 {
+        color: #e74c3c;
+        margin: 0 0 12px 0;
+        font-weight: 600;
+      }
+
+      .prevention-steps {
+        background-color: #f0f8f0;
+        border-left: 4px solid #27ae60;
+        padding: 16px;
+        margin: 16px 0;
+      }
+
+      .prevention-steps h4 {
+        color: #27ae60;
+        margin: 0 0 12px 0;
+        font-weight: 600;
+      }
+
+      .summary-section {
+        background-color: #f8f9fa;
+        padding: 32px;
+        margin: 48px 0;
+        text-align: center;
+        border: 2px solid #3498db;
+      }
+
+      .key-points {
+        text-align: left;
+        display: inline-block;
+        margin: 20px 0;
+      }
+
+      .progress-indicator {
+        height: 4px;
+        background-color: #ecf0f1;
+        margin: 32px 0;
+      }
+
+      .progress-bar {
+        height: 100%;
+        background-color: #3498db;
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body style="">
+    <div class="header-section">
+      <h1>🛡️ Security Awareness Training</h1>
+      <p class="subtitle">Mandatory Training for New Employees</p>
+      <p><strong>Protecting Our Organization from Cyber Threats</strong></p>
+    </div>
+
+    <div class="toc">
+      <h2>📋 Training Contents</h2>
+      <ol>
+        <li>Introduction to Cybersecurity Threats</li>
+        <li>Social Engineering Attacks</li>
+        <li>Phishing Attacks</li>
+        <li>Voice Phishing (Vishing)</li>
+        <li>Impersonation Attacks</li>
+        <li>Malicious Links and Downloads</li>
+        <li>Scarcity and Urgency Tactics</li>
+        <li>Other Common Attack Techniques</li>
+        <li>Best Practices and Prevention</li>
+        <li>Key Takeaways and Summary</li>
+      </ol>
+    </div>
+
+    <div class="section">
+      <h2>1. Introduction to Cybersecurity Threats</h2>
+      <p>
+        As a new employee, you are now part of our organization's first line of defense against cyber threats.
+        Cybercriminals constantly evolve their tactics to exploit human psychology and technical vulnerabilities. This
+        training will equip you with the knowledge and skills needed to identify, avoid, and report potential security
+        threats.
+      </p>
+
+      <div class="warning-box">
+        <h4>⚠️ Critical Fact</h4>
+        <p>
+          95% of successful cyber attacks are due to human error. Your awareness and vigilance are crucial to our
+          organization's security.
+        </p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>2. Social Engineering Attacks</h2>
+      <p>
+        <strong>Social Engineering</strong> is the art of manipulating people to divulge confidential information or
+        perform actions that compromise security. Attackers exploit human psychology rather than technical
+        vulnerabilities.
+      </p>
+
+      <h3>Common Social Engineering Tactics:</h3>
+
+      <div class="attack-technique">
+        <h4>🎭 Pretexting</h4>
+        <p>Creating a fabricated scenario to engage a victim and gain their trust to obtain information or access.</p>
+        <p>
+          <strong>Example:</strong> "Hi, this is John from IT. We're updating our security systems and need to verify
+          your login credentials."
+        </p>
+      </div>
+
+      <div class="attack-technique">
+        <h4>🎁 Baiting</h4>
+        <p>
+          Offering something enticing to spark curiosity and prompt victims to take actions that compromise security.
+        </p>
+        <p>
+          <strong>Example:</strong> Leaving infected USB drives in parking lots or common areas labeled "Executive
+          Salary Information."
+        </p>
+      </div>
+
+      <div class="attack-technique">
+        <h4>🤝 Quid Pro Quo</h4>
+        <p>Offering a service or benefit in exchange for information or access.</p>
+        <p><strong>Example:</strong> "I can fix your computer problem, but first I need your username and password."</p>
+      </div>
+
+      <div class="prevention-steps">
+        <h4>🛡️ How to Protect Yourself:</h4>
+        <ul>
+          <li>Verify the identity of anyone requesting sensitive information</li>
+          <li>Be suspicious of unsolicited offers or requests</li>
+          <li>Follow established procedures for sharing information</li>
+          <li>When in doubt, consult with your supervisor or IT department</li>
+          <li>Never provide credentials over the phone or email</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>3. Phishing Attacks</h2>
+      <p>
+        <strong>Phishing</strong> is a method of trying to gather personal information using deceptive emails and
+        websites. Attackers impersonate trusted entities to steal sensitive data such as usernames, passwords, and
+        credit card details.
+      </p>
+
+      <h3>Types of Phishing:</h3>
+
+      <div class="attack-technique">
+        <h4>📧 Email Phishing</h4>
+        <p>Mass emails sent to many recipients, hoping some will take the bait.</p>
+      </div>
+
+      <div class="attack-technique">
+        <h4>🎯 Spear Phishing</h4>
+        <p>Targeted attacks directed at specific individuals or organizations.</p>
+      </div>
+
+      <div class="attack-technique">
+        <h4>🐋 Whaling</h4>
+        <p>Highly targeted attacks aimed at senior executives and high-profile targets.</p>
+      </div>
+
+      <h3>Example Phishing Email:</h3>
+      <div class="example-email">
+        <div class="email-header">
+          <strong>From:</strong> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="a1d2c4c2d4d3c8d5d8e1d8ced4d3c3c0cfcaca8fc2cecc">[email&#160;protected]</a> <span class="red-flag">RED FLAG: Extra 'k'</span><br>
+          <strong>Subject:</strong> URGENT: Your Account Will Be Suspended
+          <span class="red-flag">RED FLAG: Urgency</span><br>
+          <strong>Date:</strong> Today
+        </div>
+        <p>Dear Customer,</p>
+        <p>
+          We have detected suspicious activity on your account. <span class="red-flag">RED FLAG: Fear tactic</span> To
+          prevent account closure, you must verify your information immediately by clicking the link below:
+        </p>
+        <p>
+          <a href="#" style="color: blue">Click Here to Verify Account</a>
+          <span class="red-flag">RED FLAG: Suspicious link</span>
+        </p>
+        <p>
+          Failure to verify within 24 hours will result in permanent account suspension.
+          <span class="red-flag">RED FLAG: Time pressure</span>
+        </p>
+        <p>Thank you,<br>Customer Service</p>
+      </div>
+
+      <div class="warning-box">
+        <h4>🚨 Red Flags to Watch For:</h4>
+        <ul>
+          <li>Generic greetings ("Dear Customer" instead of your name)</li>
+          <li>Urgent or threatening language</li>
+          <li>Requests for sensitive information</li>
+          <li>Suspicious sender addresses</li>
+          <li>Spelling and grammar mistakes</li>
+          <li>Mismatched URLs when hovering over links</li>
+          <li>Unexpected attachments</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>4. Voice Phishing (Vishing)</h2>
+      <p>
+        <strong>Vishing</strong> is voice phishing conducted over the phone. Attackers use social engineering techniques
+        over voice calls to extract sensitive information or convince victims to perform certain actions.
+      </p>
+
+      <h3>Common Vishing Scenarios:</h3>
+
+      <div class="attack-technique">
+        <h4>📞 Fake Tech Support</h4>
+        <p>
+          <strong>Scenario:</strong> "This is Microsoft calling. We've detected a virus on your computer and need remote
+          access to fix it."
+        </p>
+        <p><strong>Reality:</strong> Microsoft never makes unsolicited calls about computer problems.</p>
+      </div>
+
+      <div class="attack-technique">
+        <h4>🏦 Bank Impersonation</h4>
+        <p>
+          <strong>Scenario:</strong> "This is your bank's fraud department. We need to verify your account information
+          due to suspicious activity."
+        </p>
+        <p><strong>Reality:</strong> Banks will never ask for complete account details over the phone.</p>
+      </div>
+
+      <div class="attack-technique">
+        <h4>🎟️ Prize/Survey Scams</h4>
+        <p>
+          <strong>Scenario:</strong> "Congratulations! You've won a prize. We just need some personal information to
+          process your winnings."
+        </p>
+        <p><strong>Reality:</strong> Legitimate prizes don't require sensitive information upfront.</p>
+      </div>
+
+      <div class="tip-box">
+        <h4>🔍 Vishing Warning Signs:</h4>
+        <ul>
+          <li>Unsolicited calls requesting personal information</li>
+          <li>High-pressure tactics or time-sensitive offers</li>
+          <li>Requests to download software or visit websites</li>
+          <li>Caller ID spoofing (number appears legitimate but isn't)</li>
+          <li>Requests for remote computer access</li>
+          <li>Threats of account closure or legal action</li>
+        </ul>
+      </div>
+
+      <div class="prevention-steps">
+        <h4>🛡️ Vishing Protection:</h4>
+        <ul>
+          <li>Never give personal information to unsolicited callers</li>
+          <li>Hang up and call the organization directly using official numbers</li>
+          <li>Verify the caller's identity through official channels</li>
+          <li>Be skeptical of urgent requests</li>
+          <li>Don't download software based on phone instructions</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>5. Impersonation Attacks</h2>
+      <p>
+        <strong>Impersonation attacks</strong> occur when cybercriminals pretend to be someone else to gain unauthorized
+        access to information, systems, or physical locations. These attacks exploit trust and authority relationships.
+      </p>
+
+      <h3>Types of Impersonation:</h3>
+
+      <div class="attack-technique">
+        <h4>👔 Executive Impersonation (CEO Fraud)</h4>
+        <p>
+          Attackers impersonate high-level executives to authorize fraudulent transactions or information disclosure.
+        </p>
+        <p>
+          <strong>Example:</strong> Email appearing to be from the CEO requesting urgent wire transfer to a
+          "confidential" acquisition.
+        </p>
+      </div>
+
+      <div class="attack-technique">
+        <h4>🔧 IT Support Impersonation</h4>
+        <p>Criminals pose as IT staff to gain access to systems or credentials.</p>
+        <p><strong>Example:</strong> "This is IT. We need your password to update your account security."</p>
+      </div>
+
+      <div class="attack-technique">
+        <h4>📋 Vendor/Partner Impersonation</h4>
+        <p>Attackers pretend to be from trusted partner organizations or vendors.</p>
+        <p><strong>Example:</strong> "This is your software vendor. We need to update your license information."</p>
+      </div>
+
+      <div class="attack-technique">
+        <h4>🏢 Government Agency Impersonation</h4>
+        <p>Criminals impersonate government officials or agencies.</p>
+        <p><strong>Example:</strong> "This is the IRS. You owe back taxes and must pay immediately to avoid arrest."</p>
+      </div>
+
+      <div class="prevention-steps">
+        <h4>🛡️ Impersonation Defense:</h4>
+        <ul>
+          <li>Verify identity through independent channels</li>
+          <li>Be suspicious of unusual requests, even from apparent authority figures</li>
+          <li>Follow established verification procedures</li>
+          <li>Check email headers and domains carefully</li>
+          <li>Contact the person directly using known contact information</li>
+          <li>Report suspicious requests to security team</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>6. Malicious Links and Downloads</h2>
+      <p>
+        Cybercriminals use various techniques to trick users into clicking malicious links or downloading harmful files.
+        These can lead to malware infections, data theft, or system compromise.
+      </p>
+
+      <h3>Common Malicious Link Techniques:</h3>
+
+      <div class="attack-technique">
+        <h4>🔗 URL Shortening Abuse</h4>
+        <p>Using services like bit.ly or tinyurl to hide the real destination.</p>
+        <p><strong>Example:</strong> bit.ly/urgent-update (could lead anywhere)</p>
+      </div>
+
+      <div class="attack-technique">
+        <h4>🎭 Domain Spoofing</h4>
+        <p>Creating domains that look similar to legitimate ones.</p>
+        <p><strong>Examples:</strong></p>
+        <ul>
+          <li>arnazon.com instead of amazon.com</li>
+          <li>microsft.com instead of microsoft.com</li>
+          <li>gmai1.com instead of gmail.com</li>
+        </ul>
+      </div>
+
+      <div class="attack-technique">
+        <h4>📎 Malicious Attachments</h4>
+        <p>Files that appear legitimate but contain malware.</p>
+        <p><strong>Common types:</strong> .exe, .scr, .zip, .doc, .pdf with embedded scripts</p>
+      </div>
+
+      <div class="attack-technique">
+        <h4>💾 Drive-by Downloads</h4>
+        <p>Malware automatically downloaded when visiting compromised websites.</p>
+        <p>Often occurs without user knowledge or consent.</p>
+      </div>
+
+      <div class="warning-box">
+        <h4>⚠️ Link Safety Checklist:</h4>
+        <ul>
+          <li>Hover over links to see the actual destination</li>
+          <li>Look for HTTPS and legitimate domain names</li>
+          <li>Be wary of shortened URLs</li>
+          <li>Don't click links in unexpected emails</li>
+          <li>Verify links through official websites</li>
+          <li>Use updated antivirus software</li>
+          <li>Keep browsers and plugins updated</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>7. Scarcity and Urgency Tactics</h2>
+      <p>
+        Attackers frequently use psychological pressure tactics to force quick decisions without proper consideration.
+        These tactics exploit our natural fear of missing out or facing consequences.
+      </p>
+
+      <h3>Common Pressure Tactics:</h3>
+
+      <div class="attack-technique">
+        <h4>⏰ Time Pressure</h4>
+        <p>Creating artificial deadlines to prevent careful consideration.</p>
+        <p><strong>Examples:</strong></p>
+        <ul>
+          <li>"Your account will be closed in 24 hours"</li>
+          <li>"Limited time offer expires tonight"</li>
+          <li>"Immediate action required"</li>
+        </ul>
+      </div>
+
+      <div class="attack-technique">
+        <h4>🏃‍♂️ Scarcity</h4>
+        <p>Suggesting limited availability to create urgency.</p>
+        <p><strong>Examples:</strong></p>
+        <ul>
+          <li>"Only 3 spots remaining"</li>
+          <li>"Last chance to claim your prize"</li>
+          <li>"Exclusive offer for select customers"</li>
+        </ul>
+      </div>
+
+      <div class="attack-technique">
+        <h4>😨 Fear Tactics</h4>
+        <p>Using threats or fear to motivate immediate action.</p>
+        <p><strong>Examples:</strong></p>
+        <ul>
+          <li>"Your computer is infected with viruses"</li>
+          <li>"Suspicious activity detected on your account"</li>
+          <li>"Legal action will be taken if you don't respond"</li>
+        </ul>
+      </div>
+
+      <div class="attack-technique">
+        <h4>🎁 Too Good to Be True</h4>
+        <p>Offering unrealistic benefits or rewards.</p>
+        <p><strong>Examples:</strong></p>
+        <ul>
+          <li>"You've won $1,000,000!"</li>
+          <li>"Free iPhone - just pay shipping"</li>
+          <li>"Work from home - make $5000/week"</li>
+        </ul>
+      </div>
+
+      <div class="tip-box">
+        <h4>💡 Counter-Tactics:</h4>
+        <ul>
+          <li>Take time to think - legitimate offers can wait</li>
+          <li>Verify claims through independent sources</li>
+          <li>Be skeptical of "exclusive" or "limited time" offers</li>
+          <li>Ask yourself: "Why am I being pressured to act quickly?"</li>
+          <li>Consult with colleagues or supervisors when in doubt</li>
+          <li>Remember: If it sounds too good to be true, it probably is</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>8. Other Common Attack Techniques</h2>
+
+      <h3>Additional Threats to Recognize:</h3>
+
+      <div class="attack-technique">
+        <h4>🎯 Watering Hole Attacks</h4>
+        <p>Compromising websites frequently visited by target organizations.</p>
+        <p>
+          <strong>Prevention:</strong> Keep browsers updated, use security software, be cautious on less-known websites.
+        </p>
+      </div>
+
+      <div class="attack-technique">
+        <h4>🔌 USB/Physical Media Attacks</h4>
+        <p>Infected USB drives or other storage devices left in public areas.</p>
+        <p><strong>Prevention:</strong> Never insert unknown USB devices, report found devices to security.</p>
+      </div>
+
+      <div class="attack-technique">
+        <h4>📱 Smishing (SMS Phishing)</h4>
+        <p>Phishing attacks conducted through text messages.</p>
+        <p><strong>Example:</strong> "Your bank account is locked. Click here: [malicious link]"</p>
+        <p><strong>Prevention:</strong> Don't click links in unexpected texts, verify through official channels.</p>
+      </div>
+
+      <div class="attack-technique">
+        <h4>👂 Shoulder Surfing</h4>
+        <p>Observing sensitive information by looking over someone's shoulder.</p>
+        <p><strong>Prevention:</strong> Be aware of your surroundings when entering passwords, use privacy screens.</p>
+      </div>
+
+      <div class="attack-technique">
+        <h4>🗑️ Dumpster Diving</h4>
+        <p>Searching through trash for sensitive information.</p>
+        <p><strong>Prevention:</strong> Properly shred all sensitive documents, follow data disposal policies.</p>
+      </div>
+
+      <div class="attack-technique">
+        <h4>📶 Evil Twin WiFi</h4>
+        <p>Fake WiFi hotspots that mimic legitimate networks.</p>
+        <p>
+          <strong>Prevention:</strong> Use VPN on public WiFi, verify network names with venue staff, avoid sensitive
+          activities on public networks.
+        </p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>9. Best Practices and Prevention</h2>
+
+      <div class="prevention-steps">
+        <h4>🛡️ Email Security Best Practices:</h4>
+        <ul>
+          <li>Verify sender identity before responding to requests</li>
+          <li>Don't click suspicious links or download unexpected attachments</li>
+          <li>Look for spelling errors and suspicious grammar</li>
+          <li>Check URLs carefully before clicking</li>
+          <li>Use email filtering and security software</li>
+          <li>Report suspicious emails to IT security team</li>
+        </ul>
+      </div>
+
+      <div class="prevention-steps">
+        <h4>🔒 Password and Authentication Security:</h4>
+        <ul>
+          <li>Use strong, unique passwords for each account</li>
+          <li>Enable multi-factor authentication (MFA) when available</li>
+          <li>Never share passwords or credentials</li>
+          <li>Use password managers to generate and store passwords</li>
+          <li>Change passwords if you suspect compromise</li>
+          <li>Don't write passwords down or store them insecurely</li>
+        </ul>
+      </div>
+
+      <div class="prevention-steps">
+        <h4>💻 General Security Practices:</h4>
+        <ul>
+          <li>Keep software and operating systems updated</li>
+          <li>Use antivirus software and keep it current</li>
+          <li>Be cautious with public WiFi networks</li>
+          <li>Lock your computer when stepping away</li>
+          <li>Follow the principle of least privilege</li>
+          <li>Regularly backup important data</li>
+          <li>Attend security training and stay informed</li>
+        </ul>
+      </div>
+
+      <div class="warning-box">
+        <h4>🚨 When to Report Security Incidents:</h4>
+        <ul>
+          <li>Suspected phishing emails or messages</li>
+          <li>Unusual computer behavior or performance</li>
+          <li>Unexpected password reset requests</li>
+          <li>Suspicious phone calls requesting information</li>
+          <li>Lost or stolen devices containing company data</li>
+          <li>Any potential security breach or incident</li>
+        </ul>
+        <p><strong>Remember:</strong> It's better to report a false alarm than to miss a real threat!</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>10. Emergency Response</h2>
+
+      <div class="warning-box">
+        <h4>🚨 If You Think You've Been Compromised:</h4>
+        <ol>
+          <li><strong>Don't Panic</strong> - Stay calm and act quickly</li>
+          <li><strong>Disconnect</strong> - Disconnect from the internet if possible</li>
+          <li><strong>Don't Delete</strong> - Don't delete anything as it may be evidence</li>
+          <li><strong>Report Immediately</strong> - Contact IT Security team right away</li>
+          <li><strong>Change Passwords</strong> - Change passwords on uncompromised devices</li>
+          <li><strong>Document</strong> - Write down what happened while it's fresh</li>
+        </ol>
+      </div>
+
+      <div class="tip-box">
+        <h4>📞 Emergency Contacts:</h4>
+        <ul>
+          <li><strong>IT Security Team:</strong> [Your organization's security contact]</li>
+          <li><strong>IT Help Desk:</strong> [Your organization's IT support]</li>
+          <li><strong>Management:</strong> [Your supervisor/manager]</li>
+          <li><strong>Security Incident Reporting:</strong> [Incident reporting system/email]</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="progress-indicator">
+      <div class="progress-bar"></div>
+    </div>
+
+    <div class="summary-section">
+      <h2>🎯 Key Takeaways</h2>
+      <p><strong>Congratulations! You've completed the Security Awareness Training.</strong></p>
+
+      <div class="key-points">
+        <h3>Remember These Critical Points:</h3>
+        <ul>
+          <li><strong>Think Before You Click:</strong> Always verify suspicious emails, links, and attachments</li>
+          <li><strong>Verify Identity:</strong> Confirm who you're dealing with through independent channels</li>
+          <li><strong>Resist Pressure:</strong> Legitimate requests can wait for proper verification</li>
+          <li><strong>Protect Credentials:</strong> Never share passwords or login information</li>
+          <li><strong>Stay Updated:</strong> Keep software current and use security tools</li>
+          <li><strong>Report Incidents:</strong> When in doubt, report suspicious activity immediately</li>
+          <li><strong>Trust Your Instincts:</strong> If something feels wrong, investigate further</li>
+        </ul>
+      </div>
+
+      <div class="tip-box">
+        <h4>🔄 Ongoing Security Awareness:</h4>
+        <p>
+          Security is an ongoing responsibility. Stay informed about new threats, participate in regular training
+          updates, and always maintain a security-first mindset in your daily work.
+        </p>
+      </div>
+
+      <p><strong>You are now equipped to be a cybersecurity champion in our organization!</strong></p>
+    </div>
+
+    <div class="section">
+      <h2>📚 Additional Resources</h2>
+      <ul>
+        <li>Company Security Policies and Procedures Manual</li>
+        <li>IT Security Team Contact Information</li>
+        <li>Incident Reporting Procedures</li>
+        <li>Regular Security Updates and Newsletters</li>
+        <li>Advanced Security Training Modules</li>
+      </ul>
+
+      <div class="tip-box">
+        <h4>💡 Stay Informed:</h4>
+        <p>
+          Cyber threats evolve constantly. Make sure to attend regular security updates, read security alerts, and
+          participate in ongoing training programs to maintain your awareness and skills.
+        </p>
+      </div>
+    </div>
+
+    <footer style="margin-top: 48px; padding-top: 24px; border-top: 1px solid #bdc3c7; text-align: center; color: #7f8c8d">
+      <p><strong>Security Awareness Training - New Employee Mandatory Training</strong></p>
+      <p>Version 1.0 | © 2024 | For Internal Use Only</p>
+      <p><em>Remember: Security is everyone's responsibility!</em></p>
+    </footer>
+  
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body></html>
